@@ -11,5 +11,6 @@ app.add_middleware(
     allow_methods=["GET", "POST", "PATCH", "DELETE"],
     allow_headers=["Content-Type"],
 )
-app.include_router(auth.router)
-app.include_router(tasks.router)
+for router in (auth.router, tasks.router):
+    app.include_router(router)                 # local
+    app.include_router(router, prefix="/api")  # Vercel
