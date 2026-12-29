@@ -1,4 +1,4 @@
-# Orvexa (stage 1)
+# Orvexa 
 
 ## Prerequisites (PowerShell)
     python --version   # 3.10 or newer
@@ -60,4 +60,4 @@ Projects, dashboard, filters and sorting, Kanban, calendar, analytics, login rat
 ## Git
     git init
     git add .
-    git commit -m "Orvexa stage 1"
+    git commit -m "Orvexa"
